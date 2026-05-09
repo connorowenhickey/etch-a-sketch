@@ -1,0 +1,21 @@
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 960px;
+    height:960px;
+    justify-content: center;
+    margin: auto;
+}
+
+.box {
+
+    border: 1px solid green;
+    box-sizing: border-box;
+}
+
+.button-row {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 25px;
+}
